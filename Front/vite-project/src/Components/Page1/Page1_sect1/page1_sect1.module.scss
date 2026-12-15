@@ -6,7 +6,6 @@
   background-repeat: no-repeat;
   background-position: center bottom;
   background-size: cover;
-
   .big_container {
     width: min(82vw, 1240px);
     min-height: 82vh;
@@ -26,14 +25,12 @@
     align-items: flex-start;
     justify-content: center;
     padding-bottom: 5vh;
-
     .welcome {
       display: block;
       width: min(29vw, 390px);
       height: auto;
       margin-bottom: 1.5vh;
     }
-
     h1 {
       margin: 0;
       color: #080808;
@@ -42,14 +39,12 @@
       line-height: 1.16;
       letter-spacing: -0.035em;
     }
-
     p {
       margin: 2.2vh 0 3.8vh;
       color: #808080;
       font-size: clamp(15px, 1.35vw, 19px);
       line-height: 1.55;
     }
-
     .button {
       width: 184px;
       min-height: 50px;
@@ -60,11 +55,9 @@
       font-weight: 700;
       cursor: pointer;
       transition: background-color 0.2s ease, transform 0.2s ease;
-
       &:hover {
         background-color: #854f00;
       }
-
       &:active {
         transform: translateY(1px);
       }
@@ -77,7 +70,6 @@
     align-items: center;
     justify-content: center;
     padding-bottom: 4vh;
-
     .biryani {
       display: block;
       width: min(39vw, 535px);
@@ -92,7 +84,6 @@
   .sect1 {
     min-height: 760px;
     background-position: center bottom;
-
     .big_container {
       width: 86%;
       min-height: 680px;
@@ -101,15 +92,12 @@
 
     .left {
       width: 55%;
-
       .welcome {
         width: min(38vw, 340px);
       }
-
       h1 {
         font-size: clamp(32px, 5vw, 46px);
       }
-
       p {
         font-size: 15px;
       }
@@ -117,7 +105,6 @@
 
     .right {
       width: 45%;
-
       .biryani {
         width: 46vw;
       }
@@ -129,7 +116,6 @@
   .sect1 {
     min-height: 820px;
     background-size: auto 100%;
-
     .big_container {
       width: 88%;
       min-height: 720px;
@@ -139,39 +125,31 @@
       padding-top: 7vh;
       gap: 2vh;
     }
-
     .left {
       width: 100%;
       padding-bottom: 0;
-
       .welcome {
         width: min(75vw, 330px);
       }
-
       h1 {
         font-size: clamp(34px, 9vw, 44px);
       }
-
       p {
         margin: 1.8vh 0 2.5vh;
         font-size: 14px;
       }
-
       .desktop_break {
         display: none;
       }
-
       .button {
         width: 160px;
         min-height: 46px;
       }
     }
-
     .right {
       width: 100%;
       justify-content: center;
       padding-bottom: 0;
-
       .biryani {
         width: min(78vw, 390px);
         max-height: 42vh;
