@@ -1,14 +1,18 @@
-import { BrowserRouter, Route, Routes } from 'react-router-dom'
+
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import './App.css'
+
+import Header from './Header/header'
+import Page1 from './Pages/Page1'
 
 export default function App() {
     return (
-        <>
-            <BrowserRouter>
-                <Routes>
+        <BrowserRouter>
+            <Header />
 
-                </Routes>
-            </BrowserRouter>
-        </>
+            <Routes>
+                <Route path="/" element={<Page1 />} />
+            </Routes>
+        </BrowserRouter>
     )
 }
