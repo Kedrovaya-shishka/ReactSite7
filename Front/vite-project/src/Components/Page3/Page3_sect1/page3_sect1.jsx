@@ -1,3 +1,11 @@
-import clasess from '../Page3_sect1/page3_sect1.module.scss'
-import Header from '../../../Header/header'
-import { Photo } from "../../../Photo.js"
+import styles from './page3_sect1.module.scss'
+
+export default function Page3_sect1() {
+  return (
+    <section className={styles.sect1}>
+      <div className={styles.container}>
+        <h1>About Us</h1>
+      </div>
+    </section>
+  )
+}

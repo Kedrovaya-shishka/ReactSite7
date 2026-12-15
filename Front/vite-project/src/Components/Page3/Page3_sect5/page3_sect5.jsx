@@ -1,7 +1,5 @@
-import classes from '../Page3_sect5/page3_sect5.module.scss'
-import { Photo } from "../../../Photo.js"
-import { Swiper, SwiperSlide } from 'swiper/react';
-import 'swiper/css';
-import 'swiper/css/navigation';
+import Page1_sect8 from '../../Page1/Page1_sect8/page1_sect8'
 
-import { Navigation } from 'swiper/modules';
+export default function Page3_sect5() {
+  return <Page1_sect8 />
+}

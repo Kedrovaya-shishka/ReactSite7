@@ -1,0 +1,102 @@
+.sect10 {
+  width: 100%;
+  background-color: #0d1518;
+  padding: 76px 0;
+  position: relative;
+  overflow: hidden;
+  &::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 72px;
+    height: 140px;
+    background: repeating-linear-gradient(
+      90deg,
+      rgba(227, 192, 141, 0.3) 0,
+      rgba(227, 192, 141, 0.3) 1px,
+      transparent 1px,
+      transparent 7px
+    );
+  }
+  &::after {
+    content: '';
+    position: absolute;
+    right: -40px;
+    bottom: -20px;
+    width: 160px;
+    height: 160px;
+    background: repeating-linear-gradient(
+      -45deg,
+      rgba(227, 192, 141, 0.3) 0,
+      rgba(227, 192, 141, 0.3) 1px,
+      transparent 1px,
+      transparent 9px
+    );
+    clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+  }
+  .container {
+    width: 78vw;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    position: relative;
+    z-index: 1;
+  }
+  .text {
+    flex-shrink: 0;
+    p {
+      margin: 0 0 8px;
+      color: #e3c08d;
+      font-family: 'Dancing Script', cursive;
+      font-size: 32px;
+      font-weight: 700;
+    }
+    h2 {
+      margin: 0;
+      color: #ffffff;
+      font-size: 40px;
+      font-weight: 700;
+    }
+  }
+  .form {
+    flex: 1;
+    max-width: 780px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    input {
+      flex: 1;
+      min-width: 0;
+      height: 60px;
+      background-color: transparent;
+      border: 1px solid rgba(255, 255, 255, 0.65);
+      padding: 0 22px;
+      color: #ffffff;
+      font-size: 16px;
+      font-family: inherit;
+      outline: none;
+      &::placeholder {
+        color: #9ba3a8;
+      }
+    }
+    button {
+      width: 180px;
+      height: 60px;
+      flex-shrink: 0;
+      background-color: #e3c08d;
+      border: none;
+      color: #ffffff;
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+      &:hover {
+        background-color: #cca772;
+      }
+    }
+  }
+}

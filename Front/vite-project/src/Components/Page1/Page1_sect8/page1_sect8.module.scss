@@ -1,0 +1,86 @@
+.sect8 {
+  width: 100%;
+  background-color: #0d1518;
+  padding: 96px 0 108px;
+  .container {
+    width: 78vw;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .heading {
+    text-align: center;
+    margin-bottom: 52px;
+    h3 {
+      margin: 0 0 8px;
+      color: #e3c08d;
+      font-family: 'Dancing Script', cursive;
+      font-size: 34px;
+      font-weight: 700;
+    }
+    h2 {
+      margin: 0;
+      color: #ffffff;
+      font-size: 44px;
+      font-weight: 700;
+    }
+  }
+  .status {
+    color: #e3c08d;
+    font-size: 16px;
+  }
+  .error {
+    color: #ff6b6b;
+    font-size: 16px;
+  }
+  .slider {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 36px;
+    .arrow {
+      background: transparent;
+      border: none;
+      color: #ffffff;
+      font-size: 46px;
+      line-height: 1;
+      cursor: pointer;
+      padding: 6px 12px;
+      transition: color 0.2s ease;
+      &:hover {
+        color: #e3c08d;
+      }
+    }
+    .review_box {
+      max-width: 920px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      .text {
+        margin: 0 0 28px;
+        color: #c8cdd0;
+        font-size: 22px;
+        line-height: 1.75;
+        font-weight: 400;
+      }
+      .quote {
+        color: #e3c08d;
+        font-family: Georgia, serif;
+        font-size: 76px;
+        line-height: 0.65;
+        font-weight: 700;
+        margin: 14px 0 22px;
+        display: block;
+      }
+      .author {
+        margin: 0;
+        color: #ffffff;
+        font-size: 16px;
+        font-weight: 700;
+      }
+    }
+  }
+}

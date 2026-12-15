@@ -1,2 +1,5 @@
-import styles from './page2_sect9.module.scss';
+import Footer from '../../../Footer/footer'
 
+export default function Page2_sect9() {
+  return <Footer />
+}

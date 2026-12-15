@@ -15,7 +15,6 @@
     justify-content: space-between;
     gap: 3vw;
   }
-
   .left {
     position: relative;
     z-index: 1;
@@ -63,7 +62,6 @@
       }
     }
   }
-
   .right {
     width: 50%;
     display: flex;
@@ -89,7 +87,6 @@
       min-height: 680px;
       gap: 1vw;
     }
-
     .left {
       width: 55%;
       .welcome {
@@ -102,7 +99,6 @@
         font-size: 15px;
       }
     }
-
     .right {
       width: 45%;
       .biryani {

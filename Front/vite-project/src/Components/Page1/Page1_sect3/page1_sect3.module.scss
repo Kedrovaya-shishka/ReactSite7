@@ -1,0 +1,93 @@
+.sect3 {
+  width: 100%;
+  background-color: #0d1518;
+  padding: 90px 0 110px;
+  overflow: hidden;
+  .container {
+    width: 78vw;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    position: relative;
+  }
+  .photos {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+    width: 62%;
+    img {
+      width: calc(50% - 12px);
+      height: 580px;
+      object-fit: cover;
+      display: block;
+    }
+    .photo_one {
+      margin-top: 52px;
+      clip-path: polygon(0 0, calc(100% - 56px) 0, 100% 56px, 100% 100%, 0 100%);
+    }
+    .photo_two {
+      clip-path: polygon(0 0, 100% 0, 100% 100%, 56px 100%, 0 calc(100% - 56px));
+    }
+  }
+  .card_wrap {
+    position: relative;
+    width: 52%;
+    margin-left: -14%;
+    margin-top: 120px;
+    z-index: 2;
+    &::after {
+      content: '';
+      position: absolute;
+      right: -28px;
+      bottom: -28px;
+      width: 150px;
+      height: 150px;
+      background: repeating-linear-gradient(
+        -45deg,
+        rgba(227, 192, 141, 0.35) 0,
+        rgba(227, 192, 141, 0.35) 1px,
+        transparent 1px,
+        transparent 9px
+      );
+      clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+      z-index: -1;
+    }
+    .card {
+      background-color: #ffffff;
+      padding: 50px 54px;
+      clip-path: polygon(0 0, calc(100% - 52px) 0, 100% 52px, 100% 100%, 0 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      span {
+        color: #e3c08d;
+        font-family: 'Dancing Script', cursive;
+        font-size: 32px;
+        font-weight: 700;
+        margin-bottom: 10px;
+      }
+      h2 {
+        margin: 0 0 22px;
+        color: #0f1622;
+        font-size: 42px;
+        font-weight: 700;
+        line-height: 1.2;
+      }
+      p {
+        margin: 0 0 36px;
+        color: #808080;
+        font-size: 16px;
+        line-height: 1.7;
+      }
+      a {
+        color: #d7b686;
+        font-size: 16px;
+        font-weight: 600;
+        text-decoration: none;
+        &:hover {
+          color: #a26100;
+        }
+      }
+    }
+  }
+}

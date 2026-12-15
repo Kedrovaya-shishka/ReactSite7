@@ -1,2 +1,5 @@
-import styles from './page4_sect7.module.scss';
+import Footer from '../../../Footer/footer'
 
+export default function Page4_sect7() {
+  return <Footer />
+}

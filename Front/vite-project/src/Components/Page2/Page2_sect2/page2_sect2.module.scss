@@ -1,0 +1,106 @@
+.sect2 {
+  width: 100%;
+  background-color: #0b0e11;
+  padding: 90px 0 100px;
+  position: relative;
+  overflow: hidden;
+  &::after {
+    content: '';
+    position: absolute;
+    right: -40px;
+    top: 86px;
+    width: 160px;
+    height: 160px;
+    background: repeating-linear-gradient(
+      -45deg,
+      rgba(227, 192, 141, 0.32) 0,
+      rgba(227, 192, 141, 0.32) 1px,
+      transparent 1px,
+      transparent 9px
+    );
+    clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+  }
+  .container {
+    width: 78vw;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+  }
+  .heading {
+    text-align: center;
+    margin-bottom: 54px;
+    p {
+      margin: 0 0 8px;
+      color: #e3c08d;
+      font-family: 'Dancing Script', cursive;
+      font-size: 34px;
+      font-weight: 700;
+    }
+    h2 {
+      margin: 0;
+      color: #ffffff;
+      font-size: 44px;
+      font-weight: 700;
+    }
+  }
+  .status {
+    text-align: center;
+    color: #e3c08d;
+    font-size: 16px;
+  }
+  .error {
+    text-align: center;
+    color: #ff6b6b;
+    font-size: 16px;
+  }
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 28px;
+    .card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      .img_wrap {
+        width: 100%;
+        aspect-ratio: 1 / 1;
+        position: relative;
+        overflow: hidden;
+        clip-path: polygon(0 0, calc(100% - 46px) 0, 100% 46px, 100% 100%, 0 100%);
+        background-color: #161d21;
+        img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          display: block;
+          transition: transform 0.3s ease;
+        }
+        .badge {
+          position: absolute;
+          top: 18px;
+          left: 0;
+          background-color: #f1b25d;
+          color: #ffffff;
+          font-size: 12px;
+          font-weight: 700;
+          padding: 7px 14px;
+        }
+      }
+      &:hover .img_wrap img {
+        transform: scale(1.05);
+      }
+      h3 {
+        margin: 20px 0 8px;
+        color: #d8dce0;
+        font-size: 16px;
+        font-weight: 600;
+      }
+      .price {
+        color: #e3c08d;
+        font-size: 22px;
+        font-weight: 700;
+      }
+    }
+  }
+}
